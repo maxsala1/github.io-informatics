@@ -1,0 +1,41 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: crimson;
+  text-align: center;
+  font-size: 40px;
+}
+
+h2 {
+  color: black;
+}
+
+h3 {
+  color: crimson;
+}
+
+p {
+  color: red;
+}
+
+.alert-box {
+  font-weight: bold;
+  border: 2px dashed red;
+}
+
+.chill {
+  color: blue;
+  font-weight: normal;
+  border: 2px dotted blue;
+  
+}
+canvas {
+  display: block;
+  
+  
+}
