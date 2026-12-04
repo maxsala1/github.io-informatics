@@ -1,3 +1,4 @@
+
 body {
   background-color: lightblue;
   font-family: Arial;
@@ -32,10 +33,44 @@ p {
   color: blue;
   font-weight: normal;
   border: 2px dotted blue;
-  
 }
+
 canvas {
   display: block;
-  
-  
+}
+
+/* New portfolio styling */
+
+.portfolio-section {
+  margin: 25px;
+  padding: 20px;
+  border: 2px solid crimson;
+  border-radius: 10px;
+}
+
+.portfolio-section img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+
+iframe {
+  max-width: 100%;
+  border: 2px solid crimson;
+  border-radius: 8px;
+}
+
+a {
+  color: crimson;
+  font-weight: bold;
+}
+
+a:hover {
+  color: blue;
+}
+
+.navigation {
+  text-align: center;
+  margin: 20px;
 }
