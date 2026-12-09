@@ -1,7 +1,7 @@
 
 body {
   background-color: lightblue;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
 }
@@ -37,6 +37,7 @@ p {
 
 canvas {
   display: block;
+  margin: 0 auto;
 }
 
 .portfolio-section {
@@ -47,14 +48,20 @@ canvas {
 }
 
 .portfolio-section img {
-  max-width: 100%;
-  height: auto;
   display: block;
-  margin: 15px auto;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 8px;
 }
 
 iframe {
-  max-width: 100%;
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  margin: 25px auto;
   border: 2px solid crimson;
   border-radius: 8px;
 }
