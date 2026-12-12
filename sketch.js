@@ -11,14 +11,12 @@ let canvasSize = 900;
 let noiseScale = 0.02;
 let triangleAngle = 0;
 let artwork;
-let canvasElement;
 
 function setup() {
-  canvasElement = createCanvas(700, 620);
-  canvasElement.parent("artwork-container");
-
+  createCanvas(900, 800);
   noStroke();
 
+  // Original artwork
   artwork = createGraphics(900, 400);
   artwork.noStroke();
   artwork.background("lightblue");
@@ -75,25 +73,15 @@ function setup() {
 function draw() {
   background("lightblue");
 
-  // Scale the original artwork into the smaller canvas
-  let scaleFactor = min(width / 900, height / 800);
-
-  push();
-  translate(
-    (width - 900 * scaleFactor) / 2,
-    (height - 800 * scaleFactor) / 2
-  );
-  scale(scaleFactor);
-
-  // Original artwork
+  // Top section: original artwork
   image(artwork, 0, 0);
 
-  // Bottom background
+  // Bottom section: light blue background
   noStroke();
   fill("lightblue");
   rect(0, 400, 900, 400);
 
-  // Divider
+  // Divider between sections
   stroke("black");
   strokeWeight(2);
   line(0, 400, 900, 400);
@@ -104,30 +92,36 @@ function draw() {
   translate(450, 600);
   rotate(triangleAngle);
 
+  // Bigger crust
   fill("#C68642");
-  triangle(0, -120, -95, 85, 95, 85);
+  triangle(
+    0, -120,
+    -95, 85,
+    95, 85
+  );
 
+  // Bigger cheese section
   fill("#FFD447");
-  triangle(0, -105, -82, 75, 82, 75);
+  triangle(
+    0, -105,
+    -82, 75,
+    82, 75
+  );
 
+  // Bigger pepperoni
   fill("crimson");
   circle(-20, -20, 28);
   circle(25, 25, 28);
   circle(10, 40, 24);
   circle(10, -30, 23);
 
+  // Green toppings
   fill("green");
   circle(15, -55, 13);
   circle(-40, 25, 13);
 
   pop();
 
-  pop();
-
+  // Spin continuously
   triangleAngle += 0.03;
-}
-
-function windowResized() {
-  let newWidth = min(700, windowWidth - 40);
-  resizeCanvas(newWidth, newWidth * 620 / 700);
 }
