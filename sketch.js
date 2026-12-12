@@ -7,17 +7,17 @@ let palette = [
   "red"
 ];
 
-let canvasSize = 900;
+let canvasSize = 3000;
 let noiseScale = 0.02;
 let triangleAngle = 0;
 let artwork;
 
 function setup() {
-  createCanvas(1800, 800);
+  createCanvas(3000, 800);
   noStroke();
 
 
-  artwork = createGraphics(1800, 400);
+  artwork = createGraphics(3000, 400);
   artwork.noStroke();
   artwork.background("lightblue");
 
