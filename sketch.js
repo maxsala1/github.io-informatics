@@ -22,7 +22,7 @@ function setup() {
   artwork.background("lightblue");
 
 
-  for (let x = 0; x < 1000; x += 50) {
+  for (let x = 0; x < 3000; x += 50) {
     if (x % 100 === 0) {
       artwork.fill("white");
     } else {
